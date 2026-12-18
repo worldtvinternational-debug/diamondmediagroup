@@ -1,5 +1,13 @@
-
 [
+   {
+    "name": "Kyle Spickler",
+    "folder": "kyles",
+    "image": "kyles.png",
+    "audio": "kyles.mp3",
+    "transcript": "transcript.pdf",
+    "website": "https://www.summertravel.com.au/",
+    "description": "Listen to this Travel Radio Australia interview featuring Kyle Spickler from Summer Travel Australia"
+},
   {
     "name": "Erik Neergaard",
     "folder": "ericn",
