@@ -1,1602 +1,1577 @@
-[
-   {
-    "name": "Kyle Spickler",
-    "folder": "kyles",
-    "image": "kyles.png",
-    "audio": "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/kyles.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.summertravel.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Kyle Spickler from Summer Travel Australia"
-},
-  {
-    "name": "Erik Neergaard",
-    "folder": "ericn",
-    "image": "ericn.png",
-    "audio": "ericn.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://thgcreative.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Erik Neergaard from THG Creative"
-  },
+﻿[
     {
-    "name": "Pankaj Taneja",
-    "folder": "pankaj",
-    "image": "pankaj.png",
-    "audio": "pankaj.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.pankajtaneja.eu/",
-    "description": "Listen to this Travel Radio Australia interview featuring Pankaj Taneja from Pankaj Taneja EU"
-},
-      {
-    "name": "Nick van Thull and Xavier Houben",
-    "folder": "nickv",
-    "image": "nickv.png",
-    "audio": "nickv.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.referox.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Nick van Thull from ReFerox F1 driving simulators and Xavier Houben from iP2 Group"
-  },
+        "name":  "Kyle Spickler",
+        "folder":  "kyles",
+        "image":  "kyles.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/kyles.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.summertravel.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Kyle Spickler from Summer Travel Australia"
+    },
     {
-    "name": "Diego Di Tomasso",
-    "folder": "diegod",
-    "image": "diegod.png",
-    "audio": "diegod.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.overthereality.ai/",
-    "description": "Listen to this Travel Radio Australia interview featuring Diego Di Tomasso from Over The Reality"
-  },
-   {
-    "name": "Vasco Santos",
-    "folder": "vasco",
-    "image": "vasco.png",
-    "audio": "vasco.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.ingka.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Vasco Santos from Ingka Worldwide"
-  },
-        {
-    "name": "Julie Fiztsimmins",
-    "folder": "julief",
-    "image": "julief.png",
-    "audio": "julief.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.lodestaruk.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Julie Fiztsimmins from Lodestar UK"
-  }, 
-     {
-    "name": "Sergio Ferrari",
-    "folder": "sergiof",
-    "image": "sergiof.png",
-    "audio": "sergiof.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.industrialfrigoice.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Sergio Ferrari from Industrial Frigo Ice"
-  },
-     {
-    "name": "Ivars Beitans",
-    "folder": "ivarsb",
-    "image": "ivarsb.png",
-    "audio": "ivarsb.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://siguldaadventures.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Ivars Beitans from Aerodium"
-  },
-  {
-    "name": "Mike Robertson",
-    "folder": "miker",
-    "image": "miker.png",
-    "audio": "miker.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.18players.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Mike Robertson from 18 Players.com"
-  },
-  {
-    "name": "Robin Castle",
-    "folder": "robinc",
-    "image": "robinc.png",
-    "audio": "robinc.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.adventurehouseswap.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Robin Castle from Adventure House Swap"
-},
-  {
-    "name": "Steve Makris - The Seventh Seat TV Series",
-    "folder": "makris",
-    "image": "makris.png",
-    "audio": "makris.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.theseventhseat.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Geoff Harrison and Steve Makris from The Seventh Seat TV Series"
-  },
+        "name":  "Erik Neergaard",
+        "folder":  "ericn",
+        "image":  "ericn.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/ericn/ericn.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://thgcreative.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Erik Neergaard from THG Creative"
+    },
     {
-    "name": "Keith McDonnell",
-    "folder": "eitravel",
-    "image": "eitravel.png",
-    "audio": "eitravel.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.eitravelgroup.ie",
-    "description": "Listen to this Travel Radio Australia interview featuring Keith McDonnell from EI Travel, Ireland"
-  },
-      {
-    "name": "Gregoire Lamarche",
-    "folder": "gregla",
-    "image": "gregla.png",
-    "audio": "gregla.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.golfstars.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Gregoire Lamarche from GolfStars France"
-  },
-   {
-    "name": "Becca Tootil",
-    "folder": "beccat",
-    "image": "beccat.png",
-    "audio": "beccat.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.tourismni.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Becca Tootil from Tourism Northern Ireland"
-  },
- {
-    "name": "Juano Saniger",
-    "folder": "swingline",
-    "image": "swingline.png",
-    "audio": "swingline.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.jsswingline.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Juano Saniger from JS Swingline Golf Jewelry"
-  },
-      {
-    "name": "Fiona Ashton",
-    "folder": "fionan",
-    "image": "fionan.png",
-    "audio": "fionan.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.igtmarket.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Fiona Ashton from IGTM"
-  },
-        {
-    "name": "Regis Faure",
-    "folder": "regis",
-    "image": "regis.png",
-    "audio": "regis.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.palaisdesfestivals.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Regis Faure from Palais de Festivals"
-  },
-   {
-    "name": "Paul O'Dea",
-    "folder": "paulodea",
-    "image": "paulodea.png",
-    "audio": "paulodea.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.ireland.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Paul O'Dea from Ireland Tourism"
-  },
-     {
-    "name": "Joan Shaw",
-    "folder": "joanshaw",
-    "image": "joanshaw.png",
-    "audio": "joanshaw.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.visitgeorge.co.za",
-    "description": "Listen to this Travel Radio Australia interview featuring Joan Shaw from Visit George South Africa"
-  },
-       {
-    "name": "Elsa Maria Honeker",
-    "folder": "elsamaria",
-    "image": "elsamaria.png",
-    "audio": "elsamaria.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.seazentravel.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Elsa Maria Honeker from SeaZen Travel Austria"
-  },
-       {
-    "name": "Mark Stack",
-    "folder": "markstack",
-    "image": "markstack.png",
-    "audio": "markstack.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.sspgolf.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Mark Stack from SSP Golf Energy Bars"
-  },
-       {
-    "name": "Peter Loughnane",
-    "folder": "peterl",
-    "image": "peterl.png",
-    "audio": "peterl.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.corkgolfclub.ie",
-    "description": "Listen to this Travel Radio Australia interview featuring Peter Loughnane from Cork Golf Club Ireland"
-  },
-     {
-    "name": "Sean Coyle",
-    "folder": "seancoyle",
-    "image": "seancoyle.png",
-    "audio": "seancoyle.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.seancoylegolfevents.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Sean Coyle from Sean Coyle Golf Events."
-  },
-   {
-    "name": "Stephan Gurtler",
-    "folder": "stephan",
-    "image": "stephan.png",
-    "audio": "stephan.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.mygolfconcierge.travel",
-    "description": "Listen to this Travel Radio Australia interview featuring Stephan Gurtler from My Golf Concierge Austria"
-  },
-   {
-    "name": "Lizle De Wet",
-    "folder": "lizle",
-    "image": "lizle.png",
-    "audio": "lizle.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.adoreafrica.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Lizle De Wet from Adore Africa"
-  },
-     {
-    "name": "Stefan Katter",
-    "folder": "steffan",
-    "image": "steffan.png",
-    "audio": "steffan.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.golfscape.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Stefan Katter from Golfscape"
-  },
-   {
-    "name": "John Eggleston",
-    "folder": "johneggleston",
-    "image": "johneggleston.png",
-    "audio": "johneggleston.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.ballybuniongolfclub.com",
-    "description": "Listen to this Travel Radio Australia interview featuring John Eggleston from Ballybunion Golf Club Ireland"
-  },
+        "name":  "Pankaj Taneja",
+        "folder":  "pankaj",
+        "image":  "pankaj.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/pankaj/pankaj.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.pankajtaneja.eu/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Pankaj Taneja from Pankaj Taneja EU"
+    },
     {
-    "name": "Avin Jain",
-    "folder": "avinjain",
-    "image": "avinjain.png",
-    "audio": "avinjain.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.toursforus.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Avin Jain from Tours For Us India"
-  },
-  {
-    "name": "Michael Tear",
-    "folder": "mtear",
-    "image": "mtear.png",
-    "audio": "mtear.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.wildbear.tv",
-    "description": "Listen to this Travel Radio Australia interview featuring Michael Tear from Wild Bear TV"
-  },
-  {
-    "name": "Nel Minchin",
-    "folder": "nelminchin",
-    "image": "nelminchin.png",
-    "audio": "nelminchin.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.easytiger.tv",
-    "description": "Listen to this Travel Radio Australia interview featuring Nel Minchin from Easy Tiger Productions"
-  },
+        "name":  "Nick van Thull and Xavier Houben",
+        "folder":  "nickv",
+        "image":  "nickv.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/nickv/nickv.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.referox.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Nick van Thull from ReFerox F1 driving simulators and Xavier Houben from iP2 Group"
+    },
     {
-    "name": "Bruce Rosard",
-    "folder": "bruce",
-    "image": "bruce.png",
-    "audio": "bruce.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://arival.travel/",
-    "description": "Listen to this Travel Radio Australia interview featuring Bruce Rosard from arival.travel"
-  },
-  {
-    "name": "Janelle Visser",
-    "folder": "janelle-vissar",
-    "image": "janelle-vissar.png",
-    "audio": "janelle-vissar.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://arival.travel/",
-    "description": "Listen to this Travel Radio Australia interview featuring Janelle Visser from arival.travel"
-  },
-  {
-    "name": "Brett Melville",
-    "folder": "brett-melville",
-    "image": "brett-melville.png",
-    "audio": "brett-melville.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://venuesumo.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Brett Melville from Venue Sumo Australia."
-  },
-  {
-    "name": "Aaron Fessler",
-    "folder": "arron",
-    "image": "aaron.png",
-    "audio": "aaron.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.tripworks.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Aaron Fessler from tripworks.com"
-  },
-  {
-    "name": "Aldwyn Altuney",
-    "folder": "aldwyn",
-    "image": "aldwyn.png",
-    "audio": "ALDWYN.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://aaxpose.com/media-3/",
-    "description": "Listen to this Travel Radio Australia interview featuring Aldwyn Altuney from AA Xpose"
-  },
-  {
-    "name": "Ben Roberts",
-    "folder": "ben-roberts",
-    "image": "ben-roberts.png",
-    "audio": "ben-roberts.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.queenslandrail.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Ben Roberts from Queensland Rail"
-  },
-{
-  "name": "Dean Iverson",
-  "folder": "dean",
-  "image": "dean.png",
-  "audio": "dean.mp3",
-  "transcript": "transcript.pdf",
-  "website": "https://www.iversonforest.com/",
-  "description": "Listen to this Travel Radio Australia interview featuring Dean Iverson from Total Defence Australia"
-},
-  {
-    "name": "Letitia Stephenson",
-    "folder": "letitia",
-    "image": "letitia.png",
-    "audio": "letitia.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.yonderhq.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Letitia Stephenson from Yonder"
-  },
-  {
-    "name": "Des Hosie",
-    "folder": "des",
-    "image": "des.png",
-    "audio": "des.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.fireandemergency.nz/",
-    "description": "Listen to this Travel Radio Australia interview featuring Des Hosie from Fire and Emergency New Zealand"
-  },
-  {
-    "name": "Rob Vernon",
-    "folder": "rob",
-    "image": "rob.png",
-    "audio": "rob.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.fireforesight.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Rob Vernon from Fire Foresight Australia"
-  },
+        "name":  "Diego Di Tomasso",
+        "folder":  "diegod",
+        "image":  "diegod.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/diegod/diegod.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.overthereality.ai/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Diego Di Tomasso from Over The Reality"
+    },
     {
-    "name": "James Neal",
-    "folder": "jameswest",
-    "image": "jameswest.png",
-    "audio": "jameswest.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.westernaustralia.com/au/home",
-    "description": "Listen to this Travel Radio Australia interview featuring James Neal from Visit Western Australia"
-  },
-      {
-    "name": "John Boulding",
-    "folder": "johnb",
-    "image": "johnb.png",
-    "audio": "johnb.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://voxtours.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring John Boulding from Vox Tours"
-  },
-   {
-    "name": "Derryn Hinch Tribute",
-    "folder": "derryn",
-    "image": "derryn.png",
-    "audio": "derryn.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.youtube.com/watch?v=TDeYtJgt1tE",
-    "description": "Listen to this Travel Radio Australia tribute to broadcaster Derryn Hinch"
-  },
-   {
-    "name": "Matthew Thompson",
-    "folder": "mattsurf",
-    "image": "mattsurf.png",
-    "audio": "mattsurf.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://lifesaving.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Matthew Thompson from Surf Life Saving Queensland"
-  },
-  {
-    "name": "Rebecca Noy",
-    "folder": "rebecca",
-    "image": "rebecca.png",
-    "audio": "rebecca.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://dreamworld.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Rebecca Noy from Dreamworld Australia"
-  },
-  {
-    "name": "John Boris",
-    "folder": "johnboris",
-    "image": "johnb1.png",
-    "audio": "johnb.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.bigred.group/about-us/leaders/",
-    "description": "Listen to this Travel Radio Australia interview featuring John Boris from Big Red Group"
-  },
-{
-    "name": "John Wilson",
-    "folder": "johnwilson",
-    "image": "johnwilson.png",
-    "audio": "johnwilson.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.yha.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring John Wilson from YHA Australia"
-  },
-  {
-    "name": "Melanie Summer",
-    "folder": "melanie",
-    "image": "melanie.png",
-    "audio": "melanie.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.fortresslearning.edu.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Melanie Summer from Fortress Learning Australia"
-  },
-{
-    "name": "Zadok Jaring ",
-    "folder": "zad",
-    "image": "zad.png",
-    "audio": "zad.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.facebook.com/zadok.jaring",
-    "description": "Listen to this Travel Radio Australia interview featuring Zadok Jaring from Amsterdam"
-  },
-{
-    "name": "Meghan Forbes",
-    "folder": "meghan",
-    "image": "meghan.png",
-    "audio": "meghan.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.fotaflo.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Meghan Forbes from Fotaflo"
-  },
-  {
-    "name": "Thomas Von Mossner",
-    "folder": "thomas",
-    "image": "thomas.png",
-    "audio": "thomas.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.getyourguide.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Thomas Von Mosner from Get Your Guide"
-   },
-   {
-    "name": "Suzy Bohan",
-    "folder": "suzy",
-    "image": "suzy.png",
-    "audio": "suzy.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.moretonbay.qld.gov.au/Events",
-    "description": "Listen to this Travel Radio Australia interview featuring Suzy Bohan from Moreton Bay Events"
-   },
+        "name":  "Vasco Santos",
+        "folder":  "vasco",
+        "image":  "vasco.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/vasco/vasco.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.ingka.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Vasco Santos from Ingka Worldwide"
+    },
     {
-    "name": "Nikki Clerke",
-    "folder": "nikki",
-    "image": "nikki.png",
-    "audio": "nikki.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.seemoretours.co.nz/",
-    "description": "Listen to this Travel Radio Australia interview featuring Nikki Clerke from See More Tours New Zealand"
-   },
+        "name":  "Julie Fiztsimmins",
+        "folder":  "julief",
+        "image":  "julief.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/julief/julief.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.lodestaruk.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Julie Fiztsimmins from Lodestar UK"
+    },
     {
-    "name": "Rahim Uddin",
-    "folder": "rahim",
-    "image": "rahim.png",
-    "audio": "rahim.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.jtrholidays.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Rahim Uddin from JTR Holidays"
-   },
+        "name":  "Sergio Ferrari",
+        "folder":  "sergiof",
+        "image":  "sergiof.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/sergiof/sergiof.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.industrialfrigoice.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Sergio Ferrari from Industrial Frigo Ice"
+    },
     {
-    "name": "Macartan Gaughn",
-    "folder": "mack",
-    "image": "mack.png",
-    "audio": "mack.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://tashi.travel/solutions/enterprise-travel-marketplaces",
-    "description": "Listen to this Travel Radio Australia interview featuring Macartan Gaughn from Tashi"
-   },  
+        "name":  "Ivars Beitans",
+        "folder":  "ivarsb",
+        "image":  "ivarsb.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/ivarsb/ivarsb.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://siguldaadventures.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Ivars Beitans from Aerodium"
+    },
     {
-    "name": "Lisa Chambers",
-    "folder": "lisa",
-    "image": "lisa.png",
-    "audio": "lisa.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.cairnsadventuregroup.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Lisa Chambers from Cairns Adventure Group"
-   },  
+        "name":  "Mike Robertson",
+        "folder":  "miker",
+        "image":  "miker.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/miker/miker.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.18players.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Mike Robertson from 18 Players.com"
+    },
     {
-    "name": "Karen Larsen",
-    "folder": "karen",
-    "image": "karen.png",
-    "audio": "karen.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.headout.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Karen Larsen from Headout Australia"
-   },    
-     {
-    "name": "Fabienne Wintle",
-    "folder": "fabienne",
-    "image": "fabienne.png",
-    "audio": "fabienne.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.tourismtribe.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Fabienne Wintle from Tourism Tribe Australia"
-   },  
-   {
-    "name": "Kate Coxall",
-    "folder": "katec",
-    "image": "katec.png",
-    "audio": "katec.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://prodigywildfire.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Kate Coxall from Prodigy Wildfire Solutions Australia"
-   },   
+        "name":  "Robin Castle",
+        "folder":  "robinc",
+        "image":  "robinc.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/robinc/robinc.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.adventurehouseswap.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Robin Castle from Adventure House Swap"
+    },
     {
-    "name": "Tim Webb",
-    "folder": "tim",
-    "image": "tim.png",
-    "audio": "tim.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://soterinternational.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Tim Webb from Soter International Australia"
-   },   
+        "name":  "Steve Makris - The Seventh Seat TV Series",
+        "folder":  "makris",
+        "image":  "makris.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/makris/makris.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.theseventhseat.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Geoff Harrison and Steve Makris from The Seventh Seat TV Series"
+    },
     {
-    "name": "Michelle Pianowski",
-    "folder": "pj",
-    "image": "PJ.png",
-    "audio": "PJ.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://heypj.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Michelle Pianowski from Hey PJ Tours"
-   },   
-  {
-    "name": "Lucas Schopman",
-    "folder": "lucas",
-    "image": "lucas.png",
-    "audio": "lucas.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://ambassade-hotel.nl/",
-    "description": "Listen to this Travel Radio Australia interview featuring Lucas Schopman from the Ambassade Hotel Amsterdam"
-   },   
-   {
-    "name": "Stephen Bailey",
-    "folder": "beatles",
-    "image": "beatles.png",
-    "audio": "beatles.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://liverpoolbeatlesmuseum.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Stephen Bailey from the Beatles Shop and Museum Liverpool"
-   },   
-  {
-    "name": "Dar Davies",
-    "folder": "dar",
-    "image": "dar.png",
-    "audio": "dar.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.imdb.com/name/nm0203659/bio/",
-    "description": "Listen to this Travel Radio Australia interview featuring Dar Davies, Australian stuntman"
-   },    
-  {
-    "name": "Ella Dunham",
-    "folder": "ella",
-    "image": "ella.png",
-    "audio": "ella.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.exsus.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Ella Dunham from Exsus Travel"
-   },    
-  {
-    "name": "Fiona Mietchen Painter",
-    "folder": "fiona",
-    "image": "fiona.png",
-    "audio": "fiona.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.billpeachjourneys.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Fiona Mietchen Painter from Bill Peach Journeys Australia"
-   },   
-  {
-    "name": "David Hasselhoff",
-    "folder": "hoff",
-    "image": "hoff.png",
-    "audio": "hoff.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.youtube.com/watch?v=CW6TpMkP8H4&t=10s",
-    "description": "Listen to this Travel Radio Australia interview featuring actor David Hasselhoff with SKI TV's Geoff Harrison"
-   },    
+        "name":  "Keith McDonnell",
+        "folder":  "eitravel",
+        "image":  "eitravel.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/eitravel/eitravel.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.eitravelgroup.ie",
+        "description":  "Listen to this Travel Radio Australia interview featuring Keith McDonnell from EI Travel, Ireland"
+    },
     {
-    "name": "Isidoro Manzanares Nieto",
-    "folder": "isa",
-    "image": "isa.png",
-    "audio": "isa.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.tourspain.es/",
-    "description": "Listen to this Travel Radio Australia interview featuring Isidoro Manzanares Nieto with Tour Spain"
-   },    
+        "name":  "Gregoire Lamarche",
+        "folder":  "gregla",
+        "image":  "gregla.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/gregla/gregla.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.golfstars.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Gregoire Lamarche from GolfStars France"
+    },
     {
-    "name": "James Cox",
-    "folder": "jamesc",
-    "image": "jamesc.png",
-    "audio": "jamesc.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.blackpoolpleasurebeach.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring James Cox from Blackpool Pleasure Beach"
-   },     
-     {
-    "name": "Johnathon Coote",
-    "folder": "jc",
-    "image": "jc.png",
-    "audio": "jc.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.imdb.com/name/nm0178507/?ref_=nv_sr_srsg_0_tt_0_nm_8_in_0_q_johnathon%20coote",
-    "description": "Listen to this Travel Radio Australia interview featuring actor Johnathon Coote"
-   },    
-   {
-    "name": "Professor Hubert Schwärzler",
-    "folder": "hubert",
-    "image": "hubert.png",
-    "audio": "hubert.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.laloupe.com/stories/sehnsucht-nach-langsamkeit",
-    "description": "Listen to this SKI TV interview featuring Professor Hubert Schwärzler from Lech Ski Resort Austria"
-   },    
+        "name":  "Becca Tootil",
+        "folder":  "beccat",
+        "image":  "beccat.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/beccat/beccat.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.tourismni.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Becca Tootil from Tourism Northern Ireland"
+    },
     {
-    "name": "Mark Hembrow",
-    "folder": "markh",
-    "image": "markh.png",
-    "audio": "markh.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.imdb.com/name/nm0375962/?ref_=fn_t_1",
-    "description": "Listen to this Travel Radio Australia  interview featuring actor Mark Hembrow"
-   },    
-   {
-    "name": "David Wensley",
-    "folder": "davew",
-    "image": "davew.png",
-    "audio": "davew.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/dave-wensley-159990133/",
-    "description": "Listen to this Travel Radio Australia interview featuring David Wensley"
-   },
-     {
-    "name": "Amsterdam New Year 2024/2025 with Big Franky",
-    "folder": "franky",
-    "image": "franky.png",
-    "audio": "franky.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.facebook.com/bigfranky.dejager/",
-    "description": "Listen to this Travel Radio Australia interview featuring Amsterdams Big Franky and Geoff Harrison"
-},
-   {
-    "name": "William Smith",
-    "folder": "wills",
-    "image": "wills.png",
-    "audio": "wills.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.motorsportauctions.com/msa-stores/silverstone-auctions/",
-    "description": "Listen to this Travel Radio Australia interview featuring William Smith from Silverstone Car Auctions"
-   },   
-   {
-    "name": "Werner Fritz",
-    "folder": "werner",
-    "image": "werner.png",
-    "audio": "werner.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.kaesehaus-montafon.at/home/",
-    "description": "Listen to this Travel Radio Australia interview featuring Werner Fritz from Montafon Cheese Factory Austria"
-   },    
-   {
-    "name": "Craig Haslam",
-    "folder": "craig",
-    "image": "craig.png",
-    "audio": "craig.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://untamedescapes.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Craig Haslam from Untamed Escapes Australia"
-   },
-            {
-    "name": "Will Gabb",
-    "folder": "africa",
-    "image": "africa.png",
-    "audio": "africa.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://thisisafrica.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Will Gabb from This Is Africa"
-   },    
-      {
-    "name": "Peggy Sues Diner - Owner Casey",
-    "folder": "peggy",
-    "image": "peggy.png",
-    "audio": "peggy.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://peggysuesdiner.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Casey from Peggy Sues Diner USA"
-   },    
-       {
-    "name": "Tracey Lowry",
-    "folder": "tracey",
-    "image": "tracey.jpg",
-    "audio": "tracey.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.travelmanagers.com.au/ptm/TraceyLowry/",
-    "description": "Listen to this Travel Radio Australia interview featuring Tracey Lowry from Travel Managers Australia"
-   },   
-      {
-    "name": "Jose David Aledo",
-    "folder": "valencia",
-    "image": "valencia.jpg",
-    "audio": "valencia.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.visitvalencia.com/en",
-    "description": "Listen to this Travel Radio Australia interview featuring Jose David Aledo from Valencia Tourism"
-   },    
-  {
-    "name": "Palle Bo",
-    "folder": "palle",
-    "image": "palle.png",
-    "audio": "palle.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.theradiovagabond.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring travel journalist Palle Bo"
-   },
-   {
-    "name": "Helena Van Gelder",
-    "folder": "helena",
-    "image": "helena.png",
-    "audio": "helena.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.facebook.com/Prinsengracht969",
-    "description": "Listen to this Travel Radio Australia interview featuring Helena Van Gelder, owner of Prinsengracht 969 B and B Amsterdam"
-   },    
+        "name":  "Juano Saniger",
+        "folder":  "swingline",
+        "image":  "swingline.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/swingline/swingline.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.jsswingline.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Juano Saniger from JS Swingline Golf Jewelry"
+    },
     {
-    "name": "Deborah Pearce",
-    "folder": "noosa",
-    "image": "noosa.png",
-    "audio": "noosa.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.facebook.com/TourismNoosa/",
-    "description": "Listen to this Travel Radio Australia interview featuring Deborah Pearce from Tourism Noosa Australia"
-   },    
-  {
-    "name": "Michel Ayub",
-    "folder": "saopaulo",
-    "image": "saopaulo.png",
-    "audio": "saopaulo.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://visitesaopaulo.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Michel Ayub from Visit Sao Paulo"
-   },   
+        "name":  "Fiona Ashton",
+        "folder":  "fionan",
+        "image":  "fionan.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/fionan/fionan.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.igtmarket.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Fiona Ashton from IGTM"
+    },
     {
-    "name": "Dael Liddicoat",
-    "folder": "dale",
-    "image": "dale.png",
-    "audio": "dale.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.lediwatermaker.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Dael Liddicoat from Ledi Desalination Australia"
-   },   
+        "name":  "Regis Faure",
+        "folder":  "regis",
+        "image":  "regis.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/regis/regis.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.palaisdesfestivals.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Regis Faure from Palais de Festivals"
+    },
     {
-    "name": "Patrick Ortlieb",
-    "folder": "patrick",
-    "image": "patrick.png",
-    "audio": "patrick.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.montanaoberlech.at/patrick-ortlieb-hotel/",
-    "description": "Listen to this Travel Radio Australia interview featuring Patrick Ortlieb from the Lech Ski Resort in Austria"
-   },    
-     {
-    "name": "Steven Rittey",
-    "folder": "stevenfreewheel",
-    "image": "steven.png",
-    "audio": "steven.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://freewheelholidays.co.uk/",
-    "description": "Listen to this Travel Radio Australia interview featuring Steven Rittey from Freewheel Holidays UK"
-   },    
-   {
-    "name": "Slovenia Tourism",
-    "folder": "slovenia",
-    "image": "slovenia.png",
-    "audio": "slovenia.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.slovenia.info/en",
-    "description": "Listen to this Travel Radio Australia interview featuring Alexandria from Slovenia Tourist Board"
-   },   
+        "name":  "Paul O\u0027Dea",
+        "folder":  "paulodea",
+        "image":  "paulodea.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/paulodea/paulodea.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.ireland.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Paul O\u0027Dea from Ireland Tourism"
+    },
     {
-    "name": "Alex Kakalis",
-    "folder": "alexk",
-    "image": "alexk.png",
-    "audio": "alexk.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/alexandros-kakalis-%CE%B1%CE%BB%CE%B5%CE%BE%CE%B1%CE%BD%CE%B4%CF%81%CE%BF%CF%82-%CE%BA%CE%B1%CE%BA%CE%B1%CE%BB%CE%B7%CF%82-29281727/",
-    "description": "Listen to this Travel Radio Australia interview featuring Alex Kakalis from London"
-   },    
-      {
-    "name": "Ava Cherry",
-    "folder": "ava",
-    "image": "ava.png",
-    "audio": "ava.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.facebook.com/theavacherry",
-    "description": "Listen to this Travel Radio Australia interview featuring international singer Ava Cherry"
-   },   
-  {
-    "name": "Tom Allbrand",
-    "folder": "tomall",
-    "image": "tomall.png",
-    "audio": "tomall.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://visit.brussels/en",
-    "description": "Listen to this Travel Radio Australia interview featuring Tom Allbrand from Visit Brussels"
-   },   
+        "name":  "Joan Shaw",
+        "folder":  "joanshaw",
+        "image":  "joanshaw.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/joanshaw/joanshaw.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.visitgeorge.co.za",
+        "description":  "Listen to this Travel Radio Australia interview featuring Joan Shaw from Visit George South Africa"
+    },
     {
-    "name": "Caroline Blixt",
-    "folder": "caroline",
-    "image": "caroline.png",
-    "audio": "caroline.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/caroline-blixt-60831384/",
-    "description": "Listen to this Travel Radio Australia interview featuring golf and travel professional Caroline Blixt"
-   },    
-     {
-    "name": "Christine Grimble",
-    "folder": "fernie",
-    "image": "fernie.png",
-    "audio": "fernie.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://skifernie.com/resort-guide/",
-    "description": "Listen to this Travel Radio Australia interview featuring Christine Grimble from Fernie Ski Resort"
-   },    
-      {
-    "name": "Andrew Govan",
-    "folder": "earth",
-    "image": "earth.png",
-    "audio": "earth.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://earthadventure.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Andrew Govan from Earth Adventure Australia"
-   },    
-        {
-    "name": "David Cochrane",
-    "folder": "marq",
-    "image": "marq.png",
-    "audio": "marq.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://marqueelimousines.com.au/locations/sydney/",
-    "description": "Listen to this Travel Radio Australia interview featuring David Cochrane from Marquee Limosuines Sydney Australia"
-   },   
-          {
-    "name": "Michael Comley",
-    "folder": "wards",
-    "image": "wards.png",
-    "audio": "wards.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://wardsbrewery.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Michael Comley from Wards Brewery Gladstone Australia"
-   },    
+        "name":  "Elsa Maria Honeker",
+        "folder":  "elsamaria",
+        "image":  "elsamaria.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/elsamaria/elsamaria.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.seazentravel.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Elsa Maria Honeker from SeaZen Travel Austria"
+    },
     {
-    "name": "Olivier Messiaen-Ferrol",
-    "folder": "touring",
-    "image": "touring.png",
-    "audio": "touring.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.touringtreasures.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Olivier Messiaen-Ferrol from Touring Treasures Australia"
-   },    
+        "name":  "Mark Stack",
+        "folder":  "markstack",
+        "image":  "markstack.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/markstack/markstack.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.sspgolf.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Mark Stack from SSP Golf Energy Bars"
+    },
     {
-    "name": "Peter Shelley",
-    "folder": "peters",
-    "image": "peters.png",
-    "audio": "peters.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.atec.net.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Peter Shelley from the Australian Tourism Export Council (ATEC)"
-   },    
-   {
-    "name": "David Murphy",
-    "folder": "davidm",
-    "image": "davidm.png",
-    "audio": "davidm.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.rosetravel.ie/",
-    "description": "Listen to this Travel Radio Australia interview featuring David Murphy from Rose Travel Ireland"
-   },  
-{
-    "name": "Mo Garzu",
-    "folder": "backstage",
-    "image": "backstage.png",
-    "audio": "backstage.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.back-stage.nl/nl/",
-    "description": "Listen to this Travel Radio Australia interview featuring Mo Garzu from Backstage Hair and Makeup Amsterdam"
-},
-{
-    "name": "Martina Karakova",
-    "folder": "martinak",
-    "image": "martinak.png",
-    "audio": "martinak.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://slovakia.travel/",
-    "description": "Listen to this Travel Radio Australia interview featuring Martina Karakova from Slovakia Travel"
-},
-{
-    "name": "Brigadier Kevin O'Brien",
-    "folder": "kevin",
-    "image": "kevin.png",
-    "audio": "kevin.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.longtanbook.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Brigadier Kevin O'Brien"
-},
-{
-    "name": "Nasrulla Adam",
-    "folder": "nasrulla",
-    "image": "nasrulla.png",
-    "audio": "nasrulla.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://corporate.visitmaldives.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Nasrulla Adam from Visit Maldives"
-},
-{
-    "name": "Matthew Hindmarch",
-    "folder": "matthewh",
-    "image": "matthewh.png",
-    "audio": "matthewh.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.kataseabreeze.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Matthew Hindmarch from Kata Seabreeze Resort Thailand"
-},
-{
-    "name": "Leon Ellis",
-    "folder": "leon",
-    "image": "leon.png",
-    "audio": "leon.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://awwt.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Leon Ellis from Australia and Worldwide Travel"
-},
-{
-    "name": "Natasha Dunn",
-    "folder": "jetlogic",
-    "image": "jetlogic.png",
-    "audio": "jetlogic.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://jet-logic.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Natasha Dunn from Jet Logic"
-},
-{
-    "name": "Alfred Smolik",
-    "folder": "alfred",
-    "image": "alfred.png",
-    "audio": "alfred.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/alfred-smolik-1450a3104/",
-    "description": "Listen to this Travel Radio Australia interview featuring Alfred Smolik from Management Life TV Austria"
-},
-{
-    "name": "Janice Kurrle",
-    "folder": "janice",
-    "image": "janice.png",
-    "audio": "janice.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://tourism.sa.gov.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Janice Kurrle from Tourism South Australia"
-},
-{
-    "name": "Aaron Bell",
-    "folder": "aaronb",
-    "image": "aaronb.png",
-    "audio": "aaronb.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://kjr.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Aaron Bell from KJR Australia"
-},
-{
-    "name": "Hollie-Berri McQueen",
-    "folder": "holly",
-    "image": "holly.png",
-    "audio": "holly.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://7sisters4x4tours.com.au/",
-    "description": "Listen to this Travel Radio tAustralia interview featuring Hollie Berri McQueen from 7 Sisters 4x4 Tours Australia"
-},
-{
-    "name": "Escape Band Australia",
-    "folder": "escape",
-    "image": "escape.png",
-    "audio": "escape.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.escapelivemusic.com/",
-    "description": "Listen to this Travel Radio tAustralia interview featuring Escape Band Australia"
-},
-{
-    "name": "Iain Salteri",
-    "folder": "iain",
-    "image": "iain.png",
-    "audio": "iain.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://maytes.co/",
-    "description": "Listen to this Travel Radio Australia interview featuring Iain Salteri from Maytes Australia"
-},
-{
-    "name": "Philip Britton",
-    "folder": "kennedy",
-    "image": "kennedy.png",
-    "audio": "kennedy.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.kennedyspacecenter.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Philip Britton from the Kennedy Space Center"
-},
-{
-    "name": "Leanne Enoch MP",
-    "folder": "leannee",
-    "image": "leannee.png",
-    "audio": "leannee.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.leeanneenoch.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Leanne Enoch MP State Parliament, Queensland, Australia"
-},
-{
-    "name": "Joachim Thomas",
-    "folder": "andorra",
-    "image": "andorra.png",
-    "audio": "andorra.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://visitandorra.com/en/",
-    "description": "Listen to this Travel Radio Australia interview featuring Joachim Thomas from Visit Andorra"
-},
-{
-    "name": "Sinead Murray",
-    "folder": "ireland",
-    "image": "ireland.png",
-    "audio": "ireland.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.tourismireland.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Sinead Murray from Tourism Ireland"
-},
-{
-    "name": "Barrel Atelier - Jan",
-    "folder": "barrel",
-    "image": "barrel.png",
-    "audio": "barrel.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.barrelatelier.nl/en/",
-    "description": "Listen to this Travel Radio Australia interview featuring Jan from Barrel Altlier"
-},
-{
-    "name": "Nadesh Premam",
-    "folder": "frozen",
-    "image": "frozen.png",
-    "audio": "frozen.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://frozenbrothers.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Nadesh Premam from Frozen Brothers Worldwide"
-},
-{
-    "name": "Haider Mustafah",
-    "folder": "haider",
-    "image": "haider.png",
-    "audio": "haider.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://xylen.net/",
-    "description": "Listen to this Travel Radio Australia interview featuring Haider Mustafah from Xylen Management"
-},
-{
-    "name": "Ting Ting Guo",
-    "folder": "tingting",
-    "image": "tingting.png",
-    "audio": "tingting.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.tours4fun.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Ting Ting Guo from Tours 4 Fun"
-},
-{
-    "name": "Robert Jan Woltering",
-    "folder": "robertvan",
-    "image": "robertvan.png",
-    "audio": "robertvan.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.deleurope.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Robert Jan Woltering from De L Europe Hotel Amsterdam"
-},
-{
-    "name": "Hon. Glenn Butcher MP",
-    "folder": "glenn",
-    "image": "glenn.png",
-    "audio": "glenn.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/glennbutchermp/",
-    "description": "Listen to this Travel Radio Australia interview featuring Glenn Butcher MP from the Queensland Parliament"
-},
-{
-    "name": "Dillen Majithia",
-    "folder": "dylan",
-    "image": "dylan.png",
-    "audio": "dylan.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.goldentours.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Dillen Majithia from Golden Tours London"
-},
-{
-    "name": "Aya Kihara",
-    "folder": "golfjapan",
-    "image": "golfjapan.png",
-    "audio": "golfjapan.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://blog.thegolfjapan.jp/",
-    "description": "Listen to this Travel Radio Australia interview featuring Aya Kihara from The Golf Japan"
-},
-{
-    "name": "Deborah Pearce",
-    "folder": "rawnsley",
-    "image": "rawnsley.png",
-    "audio": "rawnsley.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.rawnsleypark.com.au/",
-    "description": "Listen to this Travel Radio Australia interview featuring Deborah Pearce from Rawnsley Park Station Australia"
-},
-{
-    "name": "Lana Kanchik",
-    "folder": "lana",
-    "image": "lana.png",
-    "audio": "lana.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.travelmanagers.com.au/ptm/lanakanchik/",
-    "description": "Listen to this Travel Radio Australia interview featuring Lana Kanchick from Travel Managers Australia"
-},
-{
-    "name": "John Laws Tribute",
-    "folder": "johnlaws",
-    "image": "johnlaws.png",
-    "audio": "johnlaws.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.youtube.com/watch?v=CYvpU1z2iLU",
-    "description": "Listen to this Travel Radio Australia interview featuring a John Laws Tribute with Geoff Harrison and Craig Willis"
-},
-{
-    "name": "Matt Hanrahan",
-    "folder": "matth",
-    "image": "matth.png",
-    "audio": "matth.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.outliergrp.com/about",
-    "description": "Listen to this Travel Radio Australia interview featuring Matt Hanrahan and Franky Van Hage"
-},
-{
-    "name": "Jessica Conneely",
-    "folder": "micil",
-    "image": "micil.png",
-    "audio": "micil.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://micildistillery.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Jessica Conneely from Micil Distillery Ireland"
-},
-{
-    "name": "Michael Healy MP",
-    "folder": "michaelhealy",
-    "image": "michaelhealy.png",
-    "audio": "michaelhealy.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/michael-healy-755896267/",
-    "description": "Listen to this Travel Radio Australia interview featuring Michael Healy MP from Queensland Government"
-},
-{
-    "name": "Adam Thomas",
-    "folder": "adamthomas",
-    "image": "adamthomas.png",
-    "audio": "adamthomas.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.instagram.com/adam__thomas_merimbula/",
-    "description": "Listen to this Travel Radio Australia interview featuring world traveler Adam Thomas"
-},
-{
-    "name": "Cr. Matt Burnett",
-    "folder": "mattburnett",
-    "image": "mattburnett.png",
-    "audio": "mattburnett.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/matt-burnett-1757b1110/",
-    "description": "Listen to this Travel Radio Australia interview featuring Cr. Matt Burnett - Mayor of the Gladstone Regional Council"
-},
-{
-    "name": "Miriam Pullman",
-    "folder": "oneworld",
-    "image": "oneworld.png",
-    "audio": "oneworld.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.oneworld.com/airport-lounges/oneworld-lounges/ams",
-    "description": "Listen to this Travel Radio Australia interview featuring Miriam Pullman from the One World Lounge, Amsterdam"
-},
-{
-    "name": "Ross Oliver",
-    "folder": "rossoliver",
-    "image": "rossoliver.png",
-    "audio": "rossoliver.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.galgormcastle.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Ross Oliver, Director of Golf at Galgorm Castle Ireland"
-},
-{
-    "name": "Reuben Gray",
-    "folder": "ruben",
-    "image": "ruben.png",
-    "audio": "ruben.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/reuben-gray-2b7b10297/",
-    "description": "Listen to this Travel Radio Australia interview featuring Reuben Gray - Director King of the Hill Nepal"
-},
-{
-    "name": "Steven Miles MP",
-    "folder": "miles",
-    "image": "miles.png",
-    "audio": "miles.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/reuben-gray-2b7b10297/",
-    "description": "Listen to this Travel Radio Australia interview featuring Steven Miles MP - Parliament, Queensland Australia"
-},
-{
-    "name": "Alan Brodribb",
-    "folder": "subzero",
-    "image": "subzero.png",
-    "audio": "subzero.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.thoroughbredracing.com/articles/1900/how-subzero-became-australias-horse/",
-    "description": "Listen to this Travel Radio Australia interview featuring Alan Brodribb - owner - Subzero"
-},
-{
-    "name": "Pacific Airshow",
-    "folder": "airshow",
-    "image": "airshow.png",
-    "audio": "airshow.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.pacificairshow.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Geoff Harrison from Travel Radio Australia"
-},
-{
-    "name": "Clinton Cardozo",
-    "folder": "clinton",
-    "image": "clinton.png",
-    "audio": "clinton.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.onereg.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Clinton Cardozo One Reg Travel"
-},
-{
-    "name": "Mark Duckworth",
-    "folder": "markduck",
-    "image": "markduck.png",
-    "audio": "markduck.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://bluesonbroadbeach.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Mark Duckworth from Blues on Broadbeach"
-},
-{
-    "name": "Cameron Dick",
-    "folder": "camerondick",
-    "image": "camerondick.png",
-    "audio": "camerondick.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/camerondickmp/",
-    "description": "Listen to this Travel Radio Australia interview featuring Cameron Dick MP from Queensland Parliament"
-},
-{
-    "name": "Chris Janssen",
-    "folder": "chrisj",
-    "image": "chrisj.png",
-    "audio": "chrisj.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/chrisjanssen1/",
-    "description": "Listen to this Travel Radio Australia interview featuring Chris Janssen from Sail Amsterdam"
-},
-{
-    "name": "Claire Flynn",
-    "folder": "clairef",
-    "image": "clairef.png",
-    "audio": "clairef.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.shavedcocktails.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Claire Flynn from Shaved Cocktails Gold Coast"
-},
-{
-    "name": "Steven Krijger",
-    "folder": "stevenk",
-    "image": "stevenk.png",
-    "audio": "stevenk.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://mollyinamsterdam.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Steven Krijger from Molly Malones Amsterdam"
-},
-{
-    "name": "Andy Roberts",
-    "folder": "andyroberts",
-    "image": "andyroberts.png",
-    "audio": "andyroberts.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://visitnorthamptonshire.co.uk/",
-    "description": "Listen to this Travel Radio Australia interview featuring Andy Roberts from Visit Northamptonshire UK"
-},
-{
-    "name": "Clarke Gilmore",
-    "folder": "clarke",
-    "image": "clarke.png",
-    "audio": "clarke.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.cavernclub.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Clarke Gilmore from Cavern Club Liverpool"
-},
-{
-    "name": "Siobhan De Jong",
-    "folder": "siobhan",
-    "image": "siobhan.png",
-    "audio": "siobhan.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.facebook.com/siobhan.dejong.5",
-    "description": "Listen to this Travel Radio Australia interview featuring Siobhan De Jong from Naarden, Netherlands"
-},
-{
-    "name": "Paul Wild",
-    "folder": "paulwild",
-    "image": "paulwild.png",
-    "audio": "paulwild.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.facebook.com/paul.wild.754",
-    "description": "Listen to this Travel Radio Australia interview featuring Paul Wild Actor"
-},
-{
-    "name": "Zaandvoort Tourism",
-    "folder": "zaandvoort",
-    "image": "zaandvoort.png",
-    "audio": "zaandvoort.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://visitzandvoort.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting Zaandvoort Tourism Netherlands"
-},
-{
-    "name": "New York Tour",
-    "folder": "newyork",
-    "image": "newyork.png",
-    "audio": "newyork.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.nyctourism.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting New York City"
-},
-{
-    "name": "Owen Powell",
-    "folder": "tonga",
-    "image": "tonga.png",
-    "audio": "tonga.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.tongatourism.travel/",
-    "description": "Listen to this Travel Radio Australia interview featuring Owen Powell from Tonga Tourism"
-},
-{
-    "name": "Gothenburg Tourism",
-    "folder": "gothenborg",
-    "image": "gothenborg.png",
-    "audio": "gothenborg.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.goteborg.com/en",
-    "description": "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting Gothenburg Tourism Sweden"
-},
-{
-    "name": "Eccentric Englishan Northampton",
-    "folder": "eccentric",
-    "image": "eccentric.png",
-    "audio": "eccentric.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://cafe-restaurant-bar.uk/northampton/the-eccentric-englishman-afternoon-tea-cocktail-bar-private-venue-hire/",
-    "description": "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting Eccentric Englishman Northampton"
-},
-{
-    "name": "Greenwich London Tour",
-    "folder": "greenwich",
-    "image": "greenwich.png",
-    "audio": "greenwich.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.visitgreenwich.org.uk/",
-    "description": "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting Greenwich London Tour"
-},
-{
-    "name": "Bateaux London Tour",
-    "folder": "bateaux",
-    "image": "bateaux.png",
-    "audio": "bateaux.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.thamesdinnercruise.co.uk/",
-    "description": "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting Bateaux London Cruise Tour"
-},
-{
-    "name": "Philip Allport",
-    "folder": "flynorse",
-    "image": "flynorse.png",
-    "audio": "flynorse.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://flynorse.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Philip Allport from Fly Norse Airlines"
-},
-{
-    "name": "Zad Amsterdam",
-    "folder": "zad1",
-    "image": "zad1.png",
-    "audio": "zad1.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.facebook.com/zadok.jaring",
-    "description": "Listen to this Travel Radio Australia interview featuring Zadok from Amsterdam"
-},
-{
-    "name": "Alex Kosenko",
-    "folder": "alexkos",
-    "image": "alexkos.png",
-    "audio": "alexkos.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.alexkosenkomusic.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring musician Alex Kosenko"
-},
-{
-    "name": "Jurgen - Big Franky - Meloe Melo Amsterdam",
-    "folder": "melo",
-    "image": "melo.png",
-    "audio": "melo.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.maloemelo.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Meloe Melo manager Jurgen"
-},
-{
-    "name": "Russell Street Bombing Documentary",
-    "folder": "bombing",
-    "image": "bombing.png",
-    "audio": "bombing.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.3aw.com.au",
-    "description": "Listen to this Travel Radio Australia interview featuring Geoff Harrison discussing the Russell Street Bombing Documentary"
-},
-{
-    "name": "Joe Labero",
-    "folder": "joelabero",
-    "image": "joelabero.png",
-    "audio": "joelabero.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.joelabero.com/",
-    "description": "Listen to this Travel Radio Australia interview featuring Magician Joe Labero"
-},
-{
-    "name": "Danielle Scott",
-    "folder": "daniellescott",
-    "image": "daniellescott.png",
-    "audio": "daniellescott.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.olympics.com.au/news/dani-scott-soars-to-aerials-silver/",
-    "description": "Listen to this SKI TV interview featuring Olympic Silver Medalist Danielle Scott"
-},
-{
-    "name": "Dan Keely",
-    "folder": "dankeely",
-    "image": "dankeely.png",
-    "audio": "dankeely.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.snow-camp.org.uk/",
-    "description": "Listen to this SKI TV interview featuring Dan Keely from Snow Camp UK"
-},
-{
-    "name": "Maggie Boto White",
-    "folder": "maggiebotowhite",
-    "image": "maggiebotowhite.png",
-    "audio": "maggiebotowhite.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.aircanada.com",
-    "description": "Listen to this Travel Radio Australia interview featuring Maggie Boto White from Air Canada"
-},
-{
-    "name": "Lucille Yokell",
-    "folder": "lucilleyokell",
-    "image": "lucilleyokell.png",
-    "audio": "lucilleyokell.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://wellington.new-york-city-hotel.net/en/",
-    "description": "Listen to this Travel Radio Australia interview featuring Lucille Yokell from the Wellington New York City Hotel"
-},
-{
-    "name": "Niall Watters",
-    "folder": "niallwatters",
-    "image": "niallwatters.png",
-    "audio": "niallwatters.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/niallwatters1/",
-    "description": "Listen to this Travel Radio Australia interview featuring Niall Watters from Carlichauns TV Ireland"
-},
-{
-    "name": "Iain Balshaw MBE",
-    "folder": "iainbalshaw",
-    "image": "iainbalshaw.png",
-    "audio": "iainbalshaw.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/iain-balshaw-a9768b46/",
-    "description": "Listen to this SKI TV interview featuring Iain Balshaw MBE"
-},
-{
-    "name": "Grace Harrison - BASI Level 1 Ski Instructor",
-    "folder": "graceharrison",
-    "image": "graceharrison.png",
-    "audio": "graceharrison.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/grace-harrison-846a58225/",
-    "description": "Listen to this SKI TV interview featuring Grace Harrison - BASI Level 1 Ski Instructor"
-},
-{
-    "name": "Julie Jenkins",
-    "folder": "juliejenkins",
-    "image": "juliejenkins.png",
-    "audio": "juliejenkins.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.saalbach.com/en",
-    "description": "Listen to this SKI TV interview featuring Julie Jenkins from Saalbach Hinterglemm Ski Resort"
-},
-{
-    "name": "Richard de Crespigny AM",
-    "folder": "richarddecrep",
-    "image": "richarddecrep.png",
-    "audio": "richarddecrep.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.linkedin.com/in/richard-de-crespigny-am-3bb33/",
-    "description": "Listen to this SKI TV interview featuring Richard de Crespigny AM - pilot of QF32 and author of QF32"
-},
-{
-    "name": "Jeremy Rose",
-    "folder": "jeremyrose",
-    "image": "jeremyrose.png",
-    "audio": "jeremyrose.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.powdermad.com",
-    "description": "Listen to this SKI TV interview featuring Jeremy Rose from Power Mad Ski Tours"
-},
-{
-    "name": "Daniel Elkan",
-    "folder": "danielelkan",
-    "image": "danielelkan.png",
-    "audio": "danielelkan.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://snowcarbon.co.uk/",
-    "description": "Listen to this SKI TV interview featuring Daniel Elkan from Snow Carbon Ski Tours"
-},
-{
-    "name": "Geoff Harrison and Aldwyn Altuney discuss the future of streaming media",
-    "folder": "geoff1",
-    "image": "geoff1.png",
-    "audio": "geoff1.mp3",
-    "transcript": "transcript.pdf",
-    "website": "https://www.diamondmediagroup.com.au/",
-    "description": "Listen to this Media Queen TV interview featuring Geoff Harrison and Aldwyn Altuney"
-}
+        "name":  "Peter Loughnane",
+        "folder":  "peterl",
+        "image":  "peterl.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/peterl/peterl.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.corkgolfclub.ie",
+        "description":  "Listen to this Travel Radio Australia interview featuring Peter Loughnane from Cork Golf Club Ireland"
+    },
+    {
+        "name":  "Sean Coyle",
+        "folder":  "seancoyle",
+        "image":  "seancoyle.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/seancoyle/seancoyle.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.seancoylegolfevents.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Sean Coyle from Sean Coyle Golf Events."
+    },
+    {
+        "name":  "Stephan Gurtler",
+        "folder":  "stephan",
+        "image":  "stephan.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/stephan/stephan.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.mygolfconcierge.travel",
+        "description":  "Listen to this Travel Radio Australia interview featuring Stephan Gurtler from My Golf Concierge Austria"
+    },
+    {
+        "name":  "Lizle De Wet",
+        "folder":  "lizle",
+        "image":  "lizle.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/lizle/lizle.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.adoreafrica.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Lizle De Wet from Adore Africa"
+    },
+    {
+        "name":  "Stefan Katter",
+        "folder":  "steffan",
+        "image":  "steffan.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/steffan/steffan.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.golfscape.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Stefan Katter from Golfscape"
+    },
+    {
+        "name":  "John Eggleston",
+        "folder":  "johneggleston",
+        "image":  "johneggleston.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/johneggleston/johneggleston.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.ballybuniongolfclub.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring John Eggleston from Ballybunion Golf Club Ireland"
+    },
+    {
+        "name":  "Avin Jain",
+        "folder":  "avinjain",
+        "image":  "avinjain.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/avinjain/avinjain.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.toursforus.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Avin Jain from Tours For Us India"
+    },
+    {
+        "name":  "Michael Tear",
+        "folder":  "mtear",
+        "image":  "mtear.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/mtear/mtear.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.wildbear.tv",
+        "description":  "Listen to this Travel Radio Australia interview featuring Michael Tear from Wild Bear TV"
+    },
+    {
+        "name":  "Nel Minchin",
+        "folder":  "nelminchin",
+        "image":  "nelminchin.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/nelminchin/nelminchin.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.easytiger.tv",
+        "description":  "Listen to this Travel Radio Australia interview featuring Nel Minchin from Easy Tiger Productions"
+    },
+    {
+        "name":  "Bruce Rosard",
+        "folder":  "bruce",
+        "image":  "bruce.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/bruce/bruce.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://arival.travel/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Bruce Rosard from arival.travel"
+    },
+    {
+        "name":  "Janelle Visser",
+        "folder":  "janelle-vissar",
+        "image":  "janelle-vissar.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/janelle-vissar/janelle-vissar.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://arival.travel/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Janelle Visser from arival.travel"
+    },
+    {
+        "name":  "Brett Melville",
+        "folder":  "brett-melville",
+        "image":  "brett-melville.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/brett-melville/brett-melville.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://venuesumo.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Brett Melville from Venue Sumo Australia."
+    },
+    {
+        "name":  "Aaron Fessler",
+        "folder":  "arron",
+        "image":  "aaron.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/arron/aaron.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.tripworks.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Aaron Fessler from tripworks.com"
+    },
+    {
+        "name":  "Aldwyn Altuney",
+        "folder":  "aldwyn",
+        "image":  "aldwyn.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/aldwyn/ALDWYN.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://aaxpose.com/media-3/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Aldwyn Altuney from AA Xpose"
+    },
+    {
+        "name":  "Ben Roberts",
+        "folder":  "ben-roberts",
+        "image":  "ben-roberts.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/ben-roberts/ben-roberts.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.queenslandrail.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Ben Roberts from Queensland Rail"
+    },
+    {
+        "name":  "Dean Iverson",
+        "folder":  "dean",
+        "image":  "dean.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/dean/dean.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.iversonforest.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Dean Iverson from Total Defence Australia"
+    },
+    {
+        "name":  "Letitia Stephenson",
+        "folder":  "letitia",
+        "image":  "letitia.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/letitia/letitia.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.yonderhq.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Letitia Stephenson from Yonder"
+    },
+    {
+        "name":  "Des Hosie",
+        "folder":  "des",
+        "image":  "des.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/des/des.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.fireandemergency.nz/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Des Hosie from Fire and Emergency New Zealand"
+    },
+    {
+        "name":  "Rob Vernon",
+        "folder":  "rob",
+        "image":  "rob.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/rob/rob.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.fireforesight.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Rob Vernon from Fire Foresight Australia"
+    },
+    {
+        "name":  "James Neal",
+        "folder":  "jameswest",
+        "image":  "jameswest.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/jameswest/jameswest.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.westernaustralia.com/au/home",
+        "description":  "Listen to this Travel Radio Australia interview featuring James Neal from Visit Western Australia"
+    },
+    {
+        "name":  "John Boulding",
+        "folder":  "johnb",
+        "image":  "johnb.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/johnb/johnb.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://voxtours.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring John Boulding from Vox Tours"
+    },
+    {
+        "name":  "Derryn Hinch Tribute",
+        "folder":  "derryn",
+        "image":  "derryn.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/derryn/derryn.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.youtube.com/watch?v=TDeYtJgt1tE",
+        "description":  "Listen to this Travel Radio Australia tribute to broadcaster Derryn Hinch"
+    },
+    {
+        "name":  "Matthew Thompson",
+        "folder":  "mattsurf",
+        "image":  "mattsurf.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/mattsurf/mattsurf.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://lifesaving.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Matthew Thompson from Surf Life Saving Queensland"
+    },
+    {
+        "name":  "Rebecca Noy",
+        "folder":  "rebecca",
+        "image":  "rebecca.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/rebecca/rebecca.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://dreamworld.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Rebecca Noy from Dreamworld Australia"
+    },
+    {
+        "name":  "John Boris",
+        "folder":  "johnboris",
+        "image":  "johnb1.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/johnboris/johnb.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.bigred.group/about-us/leaders/",
+        "description":  "Listen to this Travel Radio Australia interview featuring John Boris from Big Red Group"
+    },
+    {
+        "name":  "John Wilson",
+        "folder":  "johnwilson",
+        "image":  "johnwilson.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/johnwilson/johnwilson.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.yha.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring John Wilson from YHA Australia"
+    },
+    {
+        "name":  "Melanie Summer",
+        "folder":  "melanie",
+        "image":  "melanie.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/melanie/melanie.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.fortresslearning.edu.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Melanie Summer from Fortress Learning Australia"
+    },
+    {
+        "name":  "Zadok Jaring ",
+        "folder":  "zad",
+        "image":  "zad.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/zad/zad.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.facebook.com/zadok.jaring",
+        "description":  "Listen to this Travel Radio Australia interview featuring Zadok Jaring from Amsterdam"
+    },
+    {
+        "name":  "Meghan Forbes",
+        "folder":  "meghan",
+        "image":  "meghan.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/meghan/meghan.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.fotaflo.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Meghan Forbes from Fotaflo"
+    },
+    {
+        "name":  "Thomas Von Mossner",
+        "folder":  "thomas",
+        "image":  "thomas.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/thomas/thomas.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.getyourguide.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Thomas Von Mosner from Get Your Guide"
+    },
+    {
+        "name":  "Suzy Bohan",
+        "folder":  "suzy",
+        "image":  "suzy.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/suzy/suzy.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.moretonbay.qld.gov.au/Events",
+        "description":  "Listen to this Travel Radio Australia interview featuring Suzy Bohan from Moreton Bay Events"
+    },
+    {
+        "name":  "Nikki Clerke",
+        "folder":  "nikki",
+        "image":  "nikki.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/nikki/nikki.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.seemoretours.co.nz/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Nikki Clerke from See More Tours New Zealand"
+    },
+    {
+        "name":  "Rahim Uddin",
+        "folder":  "rahim",
+        "image":  "rahim.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/rahim/rahim.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.jtrholidays.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Rahim Uddin from JTR Holidays"
+    },
+    {
+        "name":  "Macartan Gaughn",
+        "folder":  "mack",
+        "image":  "mack.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/mack/mack.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://tashi.travel/solutions/enterprise-travel-marketplaces",
+        "description":  "Listen to this Travel Radio Australia interview featuring Macartan Gaughn from Tashi"
+    },
+    {
+        "name":  "Lisa Chambers",
+        "folder":  "lisa",
+        "image":  "lisa.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/lisa/lisa.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.cairnsadventuregroup.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Lisa Chambers from Cairns Adventure Group"
+    },
+    {
+        "name":  "Karen Larsen",
+        "folder":  "karen",
+        "image":  "karen.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/karen/karen.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.headout.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Karen Larsen from Headout Australia"
+    },
+    {
+        "name":  "Fabienne Wintle",
+        "folder":  "fabienne",
+        "image":  "fabienne.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/fabienne/fabienne.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.tourismtribe.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Fabienne Wintle from Tourism Tribe Australia"
+    },
+    {
+        "name":  "Kate Coxall",
+        "folder":  "katec",
+        "image":  "katec.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/katec/katec.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://prodigywildfire.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Kate Coxall from Prodigy Wildfire Solutions Australia"
+    },
+    {
+        "name":  "Tim Webb",
+        "folder":  "tim",
+        "image":  "tim.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/tim/tim.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://soterinternational.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Tim Webb from Soter International Australia"
+    },
+    {
+        "name":  "Michelle Pianowski",
+        "folder":  "pj",
+        "image":  "PJ.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/pj/PJ.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://heypj.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Michelle Pianowski from Hey PJ Tours"
+    },
+    {
+        "name":  "Lucas Schopman",
+        "folder":  "lucas",
+        "image":  "lucas.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/lucas/lucas.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://ambassade-hotel.nl/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Lucas Schopman from the Ambassade Hotel Amsterdam"
+    },
+    {
+        "name":  "Stephen Bailey",
+        "folder":  "beatles",
+        "image":  "beatles.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/beatles/beatles.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://liverpoolbeatlesmuseum.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Stephen Bailey from the Beatles Shop and Museum Liverpool"
+    },
+    {
+        "name":  "Dar Davies",
+        "folder":  "dar",
+        "image":  "dar.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/dar/dar.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.imdb.com/name/nm0203659/bio/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Dar Davies, Australian stuntman"
+    },
+    {
+        "name":  "Ella Dunham",
+        "folder":  "ella",
+        "image":  "ella.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/ella/ella.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.exsus.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Ella Dunham from Exsus Travel"
+    },
+    {
+        "name":  "Fiona Mietchen Painter",
+        "folder":  "fiona",
+        "image":  "fiona.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/fiona/fiona.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.billpeachjourneys.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Fiona Mietchen Painter from Bill Peach Journeys Australia"
+    },
+    {
+        "name":  "David Hasselhoff",
+        "folder":  "hoff",
+        "image":  "hoff.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/hoff/hoff.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.youtube.com/watch?v=CW6TpMkP8H4\u0026t=10s",
+        "description":  "Listen to this Travel Radio Australia interview featuring actor David Hasselhoff with SKI TV\u0027s Geoff Harrison"
+    },
+    {
+        "name":  "Isidoro Manzanares Nieto",
+        "folder":  "isa",
+        "image":  "isa.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/isa/isa.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.tourspain.es/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Isidoro Manzanares Nieto with Tour Spain"
+    },
+    {
+        "name":  "James Cox",
+        "folder":  "jamesc",
+        "image":  "jamesc.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/jamesc/jamesc.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.blackpoolpleasurebeach.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring James Cox from Blackpool Pleasure Beach"
+    },
+    {
+        "name":  "Johnathon Coote",
+        "folder":  "jc",
+        "image":  "jc.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/jc/jc.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.imdb.com/name/nm0178507/?ref_=nv_sr_srsg_0_tt_0_nm_8_in_0_q_johnathon%20coote",
+        "description":  "Listen to this Travel Radio Australia interview featuring actor Johnathon Coote"
+    },
+    {
+        "name":  "Professor Hubert SchwÃ¤rzler",
+        "folder":  "hubert",
+        "image":  "hubert.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/hubert/hubert.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.laloupe.com/stories/sehnsucht-nach-langsamkeit",
+        "description":  "Listen to this SKI TV interview featuring Professor Hubert SchwÃ¤rzler from Lech Ski Resort Austria"
+    },
+    {
+        "name":  "Mark Hembrow",
+        "folder":  "markh",
+        "image":  "markh.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/markh/markh.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.imdb.com/name/nm0375962/?ref_=fn_t_1",
+        "description":  "Listen to this Travel Radio Australia  interview featuring actor Mark Hembrow"
+    },
+    {
+        "name":  "David Wensley",
+        "folder":  "davew",
+        "image":  "davew.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/davew/davew.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/dave-wensley-159990133/",
+        "description":  "Listen to this Travel Radio Australia interview featuring David Wensley"
+    },
+    {
+        "name":  "Amsterdam New Year 2024/2025 with Big Franky",
+        "folder":  "franky",
+        "image":  "franky.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/franky/franky.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.facebook.com/bigfranky.dejager/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Amsterdams Big Franky and Geoff Harrison"
+    },
+    {
+        "name":  "William Smith",
+        "folder":  "wills",
+        "image":  "wills.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/wills/wills.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.motorsportauctions.com/msa-stores/silverstone-auctions/",
+        "description":  "Listen to this Travel Radio Australia interview featuring William Smith from Silverstone Car Auctions"
+    },
+    {
+        "name":  "Werner Fritz",
+        "folder":  "werner",
+        "image":  "werner.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/werner/werner.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.kaesehaus-montafon.at/home/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Werner Fritz from Montafon Cheese Factory Austria"
+    },
+    {
+        "name":  "Craig Haslam",
+        "folder":  "craig",
+        "image":  "craig.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/craig/craig.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://untamedescapes.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Craig Haslam from Untamed Escapes Australia"
+    },
+    {
+        "name":  "Will Gabb",
+        "folder":  "africa",
+        "image":  "africa.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/africa/africa.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://thisisafrica.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Will Gabb from This Is Africa"
+    },
+    {
+        "name":  "Peggy Sues Diner - Owner Casey",
+        "folder":  "peggy",
+        "image":  "peggy.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/peggy/peggy.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://peggysuesdiner.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Casey from Peggy Sues Diner USA"
+    },
+    {
+        "name":  "Tracey Lowry",
+        "folder":  "tracey",
+        "image":  "tracey.jpg",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/tracey/tracey.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.travelmanagers.com.au/ptm/TraceyLowry/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Tracey Lowry from Travel Managers Australia"
+    },
+    {
+        "name":  "Jose David Aledo",
+        "folder":  "valencia",
+        "image":  "valencia.jpg",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/valencia/valencia.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.visitvalencia.com/en",
+        "description":  "Listen to this Travel Radio Australia interview featuring Jose David Aledo from Valencia Tourism"
+    },
+    {
+        "name":  "Palle Bo",
+        "folder":  "palle",
+        "image":  "palle.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/palle/palle.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.theradiovagabond.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring travel journalist Palle Bo"
+    },
+    {
+        "name":  "Helena Van Gelder",
+        "folder":  "helena",
+        "image":  "helena.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/helena/helena.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.facebook.com/Prinsengracht969",
+        "description":  "Listen to this Travel Radio Australia interview featuring Helena Van Gelder, owner of Prinsengracht 969 B and B Amsterdam"
+    },
+    {
+        "name":  "Deborah Pearce",
+        "folder":  "noosa",
+        "image":  "noosa.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/noosa/noosa.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.facebook.com/TourismNoosa/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Deborah Pearce from Tourism Noosa Australia"
+    },
+    {
+        "name":  "Michel Ayub",
+        "folder":  "saopaulo",
+        "image":  "saopaulo.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/saopaulo/saopaulo.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://visitesaopaulo.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Michel Ayub from Visit Sao Paulo"
+    },
+    {
+        "name":  "Dael Liddicoat",
+        "folder":  "dale",
+        "image":  "dale.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/dale/dale.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.lediwatermaker.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Dael Liddicoat from Ledi Desalination Australia"
+    },
+    {
+        "name":  "Patrick Ortlieb",
+        "folder":  "patrick",
+        "image":  "patrick.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/patrick/patrick.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.montanaoberlech.at/patrick-ortlieb-hotel/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Patrick Ortlieb from the Lech Ski Resort in Austria"
+    },
+    {
+        "name":  "Steven Rittey",
+        "folder":  "stevenfreewheel",
+        "image":  "steven.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/stevenfreewheel/steven.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://freewheelholidays.co.uk/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Steven Rittey from Freewheel Holidays UK"
+    },
+    {
+        "name":  "Slovenia Tourism",
+        "folder":  "slovenia",
+        "image":  "slovenia.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/slovenia/slovenia.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.slovenia.info/en",
+        "description":  "Listen to this Travel Radio Australia interview featuring Alexandria from Slovenia Tourist Board"
+    },
+    {
+        "name":  "Alex Kakalis",
+        "folder":  "alexk",
+        "image":  "alexk.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/alexk/alexk.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/alexandros-kakalis-%CE%B1%CE%BB%CE%B5%CE%BE%CE%B1%CE%BD%CE%B4%CF%81%CE%BF%CF%82-%CE%BA%CE%B1%CE%BA%CE%B1%CE%BB%CE%B7%CF%82-29281727/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Alex Kakalis from London"
+    },
+    {
+        "name":  "Ava Cherry",
+        "folder":  "ava",
+        "image":  "ava.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/ava/ava.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.facebook.com/theavacherry",
+        "description":  "Listen to this Travel Radio Australia interview featuring international singer Ava Cherry"
+    },
+    {
+        "name":  "Tom Allbrand",
+        "folder":  "tomall",
+        "image":  "tomall.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/tomall/tomall.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://visit.brussels/en",
+        "description":  "Listen to this Travel Radio Australia interview featuring Tom Allbrand from Visit Brussels"
+    },
+    {
+        "name":  "Caroline Blixt",
+        "folder":  "caroline",
+        "image":  "caroline.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/caroline/caroline.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/caroline-blixt-60831384/",
+        "description":  "Listen to this Travel Radio Australia interview featuring golf and travel professional Caroline Blixt"
+    },
+    {
+        "name":  "Christine Grimble",
+        "folder":  "fernie",
+        "image":  "fernie.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/fernie/fernie.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://skifernie.com/resort-guide/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Christine Grimble from Fernie Ski Resort"
+    },
+    {
+        "name":  "Andrew Govan",
+        "folder":  "earth",
+        "image":  "earth.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/earth/earth.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://earthadventure.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Andrew Govan from Earth Adventure Australia"
+    },
+    {
+        "name":  "David Cochrane",
+        "folder":  "marq",
+        "image":  "marq.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/marq/marq.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://marqueelimousines.com.au/locations/sydney/",
+        "description":  "Listen to this Travel Radio Australia interview featuring David Cochrane from Marquee Limosuines Sydney Australia"
+    },
+    {
+        "name":  "Michael Comley",
+        "folder":  "wards",
+        "image":  "wards.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/wards/wards.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://wardsbrewery.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Michael Comley from Wards Brewery Gladstone Australia"
+    },
+    {
+        "name":  "Olivier Messiaen-Ferrol",
+        "folder":  "touring",
+        "image":  "touring.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/touring/touring.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.touringtreasures.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Olivier Messiaen-Ferrol from Touring Treasures Australia"
+    },
+    {
+        "name":  "Peter Shelley",
+        "folder":  "peters",
+        "image":  "peters.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/peters/peters.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.atec.net.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Peter Shelley from the Australian Tourism Export Council (ATEC)"
+    },
+    {
+        "name":  "David Murphy",
+        "folder":  "davidm",
+        "image":  "davidm.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/davidm/davidm.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.rosetravel.ie/",
+        "description":  "Listen to this Travel Radio Australia interview featuring David Murphy from Rose Travel Ireland"
+    },
+    {
+        "name":  "Mo Garzu",
+        "folder":  "backstage",
+        "image":  "backstage.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/backstage/backstage.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.back-stage.nl/nl/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Mo Garzu from Backstage Hair and Makeup Amsterdam"
+    },
+    {
+        "name":  "Martina Karakova",
+        "folder":  "martinak",
+        "image":  "martinak.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/martinak/martinak.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://slovakia.travel/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Martina Karakova from Slovakia Travel"
+    },
+    {
+        "name":  "Brigadier Kevin O\u0027Brien",
+        "folder":  "kevin",
+        "image":  "kevin.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/kevin/kevin.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.longtanbook.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Brigadier Kevin O\u0027Brien"
+    },
+    {
+        "name":  "Nasrulla Adam",
+        "folder":  "nasrulla",
+        "image":  "nasrulla.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/nasrulla/nasrulla.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://corporate.visitmaldives.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Nasrulla Adam from Visit Maldives"
+    },
+    {
+        "name":  "Matthew Hindmarch",
+        "folder":  "matthewh",
+        "image":  "matthewh.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/matthewh/matthewh.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.kataseabreeze.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Matthew Hindmarch from Kata Seabreeze Resort Thailand"
+    },
+    {
+        "name":  "Leon Ellis",
+        "folder":  "leon",
+        "image":  "leon.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/leon/leon.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://awwt.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Leon Ellis from Australia and Worldwide Travel"
+    },
+    {
+        "name":  "Natasha Dunn",
+        "folder":  "jetlogic",
+        "image":  "jetlogic.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/jetlogic/jetlogic.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://jet-logic.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Natasha Dunn from Jet Logic"
+    },
+    {
+        "name":  "Alfred Smolik",
+        "folder":  "alfred",
+        "image":  "alfred.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/alfred/alfred.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/alfred-smolik-1450a3104/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Alfred Smolik from Management Life TV Austria"
+    },
+    {
+        "name":  "Janice Kurrle",
+        "folder":  "janice",
+        "image":  "janice.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/janice/janice.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://tourism.sa.gov.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Janice Kurrle from Tourism South Australia"
+    },
+    {
+        "name":  "Aaron Bell",
+        "folder":  "aaronb",
+        "image":  "aaronb.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/aaronb/aaronb.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://kjr.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Aaron Bell from KJR Australia"
+    },
+    {
+        "name":  "Hollie-Berri McQueen",
+        "folder":  "holly",
+        "image":  "holly.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/holly/holly.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://7sisters4x4tours.com.au/",
+        "description":  "Listen to this Travel Radio tAustralia interview featuring Hollie Berri McQueen from 7 Sisters 4x4 Tours Australia"
+    },
+    {
+        "name":  "Escape Band Australia",
+        "folder":  "escape",
+        "image":  "escape.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/escape/escape.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.escapelivemusic.com/",
+        "description":  "Listen to this Travel Radio tAustralia interview featuring Escape Band Australia"
+    },
+    {
+        "name":  "Iain Salteri",
+        "folder":  "iain",
+        "image":  "iain.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/iain/iain.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://maytes.co/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Iain Salteri from Maytes Australia"
+    },
+    {
+        "name":  "Philip Britton",
+        "folder":  "kennedy",
+        "image":  "kennedy.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/kennedy/kennedy.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.kennedyspacecenter.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Philip Britton from the Kennedy Space Center"
+    },
+    {
+        "name":  "Leanne Enoch MP",
+        "folder":  "leannee",
+        "image":  "leannee.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/leannee/leannee.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.leeanneenoch.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Leanne Enoch MP State Parliament, Queensland, Australia"
+    },
+    {
+        "name":  "Joachim Thomas",
+        "folder":  "andorra",
+        "image":  "andorra.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/andorra/andorra.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://visitandorra.com/en/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Joachim Thomas from Visit Andorra"
+    },
+    {
+        "name":  "Sinead Murray",
+        "folder":  "ireland",
+        "image":  "ireland.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/ireland/ireland.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.tourismireland.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Sinead Murray from Tourism Ireland"
+    },
+    {
+        "name":  "Barrel Atelier - Jan",
+        "folder":  "barrel",
+        "image":  "barrel.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/barrel/barrel.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.barrelatelier.nl/en/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Jan from Barrel Altlier"
+    },
+    {
+        "name":  "Nadesh Premam",
+        "folder":  "frozen",
+        "image":  "frozen.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/frozen/frozen.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://frozenbrothers.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Nadesh Premam from Frozen Brothers Worldwide"
+    },
+    {
+        "name":  "Haider Mustafah",
+        "folder":  "haider",
+        "image":  "haider.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/haider/haider.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://xylen.net/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Haider Mustafah from Xylen Management"
+    },
+    {
+        "name":  "Ting Ting Guo",
+        "folder":  "tingting",
+        "image":  "tingting.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/tingting/tingting.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.tours4fun.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Ting Ting Guo from Tours 4 Fun"
+    },
+    {
+        "name":  "Robert Jan Woltering",
+        "folder":  "robertvan",
+        "image":  "robertvan.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/robertvan/robertvan.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.deleurope.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Robert Jan Woltering from De L Europe Hotel Amsterdam"
+    },
+    {
+        "name":  "Hon. Glenn Butcher MP",
+        "folder":  "glenn",
+        "image":  "glenn.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/glenn/glenn.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/glennbutchermp/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Glenn Butcher MP from the Queensland Parliament"
+    },
+    {
+        "name":  "Dillen Majithia",
+        "folder":  "dylan",
+        "image":  "dylan.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/dylan/dylan.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.goldentours.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Dillen Majithia from Golden Tours London"
+    },
+    {
+        "name":  "Aya Kihara",
+        "folder":  "golfjapan",
+        "image":  "golfjapan.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/golfjapan/golfjapan.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://blog.thegolfjapan.jp/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Aya Kihara from The Golf Japan"
+    },
+    {
+        "name":  "Deborah Pearce",
+        "folder":  "rawnsley",
+        "image":  "rawnsley.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/rawnsley/rawnsley.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.rawnsleypark.com.au/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Deborah Pearce from Rawnsley Park Station Australia"
+    },
+    {
+        "name":  "Lana Kanchik",
+        "folder":  "lana",
+        "image":  "lana.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/lana/lana.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.travelmanagers.com.au/ptm/lanakanchik/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Lana Kanchick from Travel Managers Australia"
+    },
+    {
+        "name":  "John Laws Tribute",
+        "folder":  "johnlaws",
+        "image":  "johnlaws.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/johnlaws/johnlaws.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.youtube.com/watch?v=CYvpU1z2iLU",
+        "description":  "Listen to this Travel Radio Australia interview featuring a John Laws Tribute with Geoff Harrison and Craig Willis"
+    },
+    {
+        "name":  "Matt Hanrahan",
+        "folder":  "matth",
+        "image":  "matth.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/matth/matth.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.outliergrp.com/about",
+        "description":  "Listen to this Travel Radio Australia interview featuring Matt Hanrahan and Franky Van Hage"
+    },
+    {
+        "name":  "Jessica Conneely",
+        "folder":  "micil",
+        "image":  "micil.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/micil/micil.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://micildistillery.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Jessica Conneely from Micil Distillery Ireland"
+    },
+    {
+        "name":  "Michael Healy MP",
+        "folder":  "michaelhealy",
+        "image":  "michaelhealy.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/michaelhealy/michaelhealy.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/michael-healy-755896267/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Michael Healy MP from Queensland Government"
+    },
+    {
+        "name":  "Adam Thomas",
+        "folder":  "adamthomas",
+        "image":  "adamthomas.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/adamthomas/adamthomas.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.instagram.com/adam__thomas_merimbula/",
+        "description":  "Listen to this Travel Radio Australia interview featuring world traveler Adam Thomas"
+    },
+    {
+        "name":  "Cr. Matt Burnett",
+        "folder":  "mattburnett",
+        "image":  "mattburnett.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/mattburnett/mattburnett.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/matt-burnett-1757b1110/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Cr. Matt Burnett - Mayor of the Gladstone Regional Council"
+    },
+    {
+        "name":  "Miriam Pullman",
+        "folder":  "oneworld",
+        "image":  "oneworld.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/oneworld/oneworld.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.oneworld.com/airport-lounges/oneworld-lounges/ams",
+        "description":  "Listen to this Travel Radio Australia interview featuring Miriam Pullman from the One World Lounge, Amsterdam"
+    },
+    {
+        "name":  "Ross Oliver",
+        "folder":  "rossoliver",
+        "image":  "rossoliver.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/rossoliver/rossoliver.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.galgormcastle.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Ross Oliver, Director of Golf at Galgorm Castle Ireland"
+    },
+    {
+        "name":  "Reuben Gray",
+        "folder":  "ruben",
+        "image":  "ruben.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/ruben/ruben.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/reuben-gray-2b7b10297/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Reuben Gray - Director King of the Hill Nepal"
+    },
+    {
+        "name":  "Steven Miles MP",
+        "folder":  "miles",
+        "image":  "miles.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/miles/miles.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/reuben-gray-2b7b10297/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Steven Miles MP - Parliament, Queensland Australia"
+    },
+    {
+        "name":  "Alan Brodribb",
+        "folder":  "subzero",
+        "image":  "subzero.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/subzero/subzero.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.thoroughbredracing.com/articles/1900/how-subzero-became-australias-horse/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Alan Brodribb - owner - Subzero"
+    },
+    {
+        "name":  "Pacific Airshow",
+        "folder":  "airshow",
+        "image":  "airshow.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/airshow/airshow.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.pacificairshow.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Geoff Harrison from Travel Radio Australia"
+    },
+    {
+        "name":  "Clinton Cardozo",
+        "folder":  "clinton",
+        "image":  "clinton.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/clinton/clinton.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.onereg.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Clinton Cardozo One Reg Travel"
+    },
+    {
+        "name":  "Mark Duckworth",
+        "folder":  "markduck",
+        "image":  "markduck.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/markduck/markduck.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://bluesonbroadbeach.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Mark Duckworth from Blues on Broadbeach"
+    },
+    {
+        "name":  "Cameron Dick",
+        "folder":  "camerondick",
+        "image":  "camerondick.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/camerondick/camerondick.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/camerondickmp/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Cameron Dick MP from Queensland Parliament"
+    },
+    {
+        "name":  "Chris Janssen",
+        "folder":  "chrisj",
+        "image":  "chrisj.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/chrisj/chrisj.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/chrisjanssen1/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Chris Janssen from Sail Amsterdam"
+    },
+    {
+        "name":  "Claire Flynn",
+        "folder":  "clairef",
+        "image":  "clairef.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/clairef/clairef.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.shavedcocktails.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Claire Flynn from Shaved Cocktails Gold Coast"
+    },
+    {
+        "name":  "Steven Krijger",
+        "folder":  "stevenk",
+        "image":  "stevenk.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/stevenk/stevenk.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://mollyinamsterdam.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Steven Krijger from Molly Malones Amsterdam"
+    },
+    {
+        "name":  "Andy Roberts",
+        "folder":  "andyroberts",
+        "image":  "andyroberts.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/andyroberts/andyroberts.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://visitnorthamptonshire.co.uk/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Andy Roberts from Visit Northamptonshire UK"
+    },
+    {
+        "name":  "Clarke Gilmore",
+        "folder":  "clarke",
+        "image":  "clarke.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/clarke/clarke.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.cavernclub.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Clarke Gilmore from Cavern Club Liverpool"
+    },
+    {
+        "name":  "Siobhan De Jong",
+        "folder":  "siobhan",
+        "image":  "siobhan.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/siobhan/siobhan.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.facebook.com/siobhan.dejong.5",
+        "description":  "Listen to this Travel Radio Australia interview featuring Siobhan De Jong from Naarden, Netherlands"
+    },
+    {
+        "name":  "Paul Wild",
+        "folder":  "paulwild",
+        "image":  "paulwild.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/paulwild/paulwild.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.facebook.com/paul.wild.754",
+        "description":  "Listen to this Travel Radio Australia interview featuring Paul Wild Actor"
+    },
+    {
+        "name":  "Zaandvoort Tourism",
+        "folder":  "zaandvoort",
+        "image":  "zaandvoort.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/zaandvoort/zaandvoort.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://visitzandvoort.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting Zaandvoort Tourism Netherlands"
+    },
+    {
+        "name":  "New York Tour",
+        "folder":  "newyork",
+        "image":  "newyork.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/newyork/newyork.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.nyctourism.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting New York City"
+    },
+    {
+        "name":  "Owen Powell",
+        "folder":  "tonga",
+        "image":  "tonga.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/tonga/tonga.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.tongatourism.travel/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Owen Powell from Tonga Tourism"
+    },
+    {
+        "name":  "Gothenburg Tourism",
+        "folder":  "gothenborg",
+        "image":  "gothenborg.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/gothenborg/gothenborg.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.goteborg.com/en",
+        "description":  "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting Gothenburg Tourism Sweden"
+    },
+    {
+        "name":  "Eccentric Englishan Northampton",
+        "folder":  "eccentric",
+        "image":  "eccentric.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/eccentric/eccentric.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://cafe-restaurant-bar.uk/northampton/the-eccentric-englishman-afternoon-tea-cocktail-bar-private-venue-hire/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting Eccentric Englishman Northampton"
+    },
+    {
+        "name":  "Greenwich London Tour",
+        "folder":  "greenwich",
+        "image":  "greenwich.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/greenwich/greenwich.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.visitgreenwich.org.uk/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting Greenwich London Tour"
+    },
+    {
+        "name":  "Bateaux London Tour",
+        "folder":  "bateaux",
+        "image":  "bateaux.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/bateaux/bateaux.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.thamesdinnercruise.co.uk/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Geoff Harrison visiting Bateaux London Cruise Tour"
+    },
+    {
+        "name":  "Philip Allport",
+        "folder":  "flynorse",
+        "image":  "flynorse.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/flynorse/flynorse.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://flynorse.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Philip Allport from Fly Norse Airlines"
+    },
+    {
+        "name":  "Zad Amsterdam",
+        "folder":  "zad1",
+        "image":  "zad1.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/zad1/zad1.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.facebook.com/zadok.jaring",
+        "description":  "Listen to this Travel Radio Australia interview featuring Zadok from Amsterdam"
+    },
+    {
+        "name":  "Alex Kosenko",
+        "folder":  "alexkos",
+        "image":  "alexkos.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/alexkos/alexkos.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.alexkosenkomusic.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring musician Alex Kosenko"
+    },
+    {
+        "name":  "Jurgen - Big Franky - Meloe Melo Amsterdam",
+        "folder":  "melo",
+        "image":  "melo.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/melo/melo.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.maloemelo.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Meloe Melo manager Jurgen"
+    },
+    {
+        "name":  "Russell Street Bombing Documentary",
+        "folder":  "bombing",
+        "image":  "bombing.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/bombing/bombing.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.3aw.com.au",
+        "description":  "Listen to this Travel Radio Australia interview featuring Geoff Harrison discussing the Russell Street Bombing Documentary"
+    },
+    {
+        "name":  "Joe Labero",
+        "folder":  "joelabero",
+        "image":  "joelabero.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/joelabero/joelabero.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.joelabero.com/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Magician Joe Labero"
+    },
+    {
+        "name":  "Danielle Scott",
+        "folder":  "daniellescott",
+        "image":  "daniellescott.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/daniellescott/daniellescott.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.olympics.com.au/news/dani-scott-soars-to-aerials-silver/",
+        "description":  "Listen to this SKI TV interview featuring Olympic Silver Medalist Danielle Scott"
+    },
+    {
+        "name":  "Dan Keely",
+        "folder":  "dankeely",
+        "image":  "dankeely.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/dankeely/dankeely.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.snow-camp.org.uk/",
+        "description":  "Listen to this SKI TV interview featuring Dan Keely from Snow Camp UK"
+    },
+    {
+        "name":  "Maggie Boto White",
+        "folder":  "maggiebotowhite",
+        "image":  "maggiebotowhite.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/maggiebotowhite/maggiebotowhite.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.aircanada.com",
+        "description":  "Listen to this Travel Radio Australia interview featuring Maggie Boto White from Air Canada"
+    },
+    {
+        "name":  "Lucille Yokell",
+        "folder":  "lucilleyokell",
+        "image":  "lucilleyokell.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/lucilleyokell/lucilleyokell.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://wellington.new-york-city-hotel.net/en/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Lucille Yokell from the Wellington New York City Hotel"
+    },
+    {
+        "name":  "Niall Watters",
+        "folder":  "niallwatters",
+        "image":  "niallwatters.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/niallwatters/niallwatters.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/niallwatters1/",
+        "description":  "Listen to this Travel Radio Australia interview featuring Niall Watters from Carlichauns TV Ireland"
+    },
+    {
+        "name":  "Iain Balshaw MBE",
+        "folder":  "iainbalshaw",
+        "image":  "iainbalshaw.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/iainbalshaw/iainbalshaw.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/iain-balshaw-a9768b46/",
+        "description":  "Listen to this SKI TV interview featuring Iain Balshaw MBE"
+    },
+    {
+        "name":  "Grace Harrison - BASI Level 1 Ski Instructor",
+        "folder":  "graceharrison",
+        "image":  "graceharrison.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/graceharrison/graceharrison.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/grace-harrison-846a58225/",
+        "description":  "Listen to this SKI TV interview featuring Grace Harrison - BASI Level 1 Ski Instructor"
+    },
+    {
+        "name":  "Julie Jenkins",
+        "folder":  "juliejenkins",
+        "image":  "juliejenkins.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/juliejenkins/juliejenkins.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.saalbach.com/en",
+        "description":  "Listen to this SKI TV interview featuring Julie Jenkins from Saalbach Hinterglemm Ski Resort"
+    },
+    {
+        "name":  "Richard de Crespigny AM",
+        "folder":  "richarddecrep",
+        "image":  "richarddecrep.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/richarddecrep/richarddecrep.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.linkedin.com/in/richard-de-crespigny-am-3bb33/",
+        "description":  "Listen to this SKI TV interview featuring Richard de Crespigny AM - pilot of QF32 and author of QF32"
+    },
+    {
+        "name":  "Jeremy Rose",
+        "folder":  "jeremyrose",
+        "image":  "jeremyrose.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/jeremyrose/jeremyrose.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.powdermad.com",
+        "description":  "Listen to this SKI TV interview featuring Jeremy Rose from Power Mad Ski Tours"
+    },
+    {
+        "name":  "Daniel Elkan",
+        "folder":  "danielelkan",
+        "image":  "danielelkan.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/danielelkan/danielelkan.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://snowcarbon.co.uk/",
+        "description":  "Listen to this SKI TV interview featuring Daniel Elkan from Snow Carbon Ski Tours"
+    },
+    {
+        "name":  "Geoff Harrison and Aldwyn Altuney discuss the future of streaming media",
+        "folder":  "geoff1",
+        "image":  "geoff1.png",
+        "audio":  "https://pub-08ddf4c73ce74026ab66aea42836886e.r2.dev/interviews/geoff1/geoff1.mp3",
+        "transcript":  "transcript.pdf",
+        "website":  "https://www.diamondmediagroup.com.au/",
+        "description":  "Listen to this Media Queen TV interview featuring Geoff Harrison and Aldwyn Altuney"
+    }
 ]
-  
-  
-  
-
-
-  
-  
-  
-  
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
